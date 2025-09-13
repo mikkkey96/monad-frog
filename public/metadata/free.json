@@ -1,0 +1,11 @@
+// public/metadata/free.json
+{
+  "name": "Genesis Monad Frog",
+  "description": "The first free Monad Frog for early adopters! 🐸",
+  "image": "https://your-domain.com/images/free-frog.png",
+  "attributes": [
+    {"trait_type": "Rarity", "value": "Common"},
+    {"trait_type": "Type", "value": "Genesis"},
+    {"trait_type": "Price", "value": "Free"}
+  ]
+}

@@ -1,0 +1,11 @@
+// public/metadata/premium2.json
+{
+  "name": "Fire Monad Frog", 
+  "description": "Ultra rare Fire Frog! The hottest NFT on Monad! 🔥🐸",
+  "image": "https://your-domain.com/images/premium-frog-2.png",
+  "attributes": [
+    {"trait_type": "Rarity", "value": "Ultra Rare"},
+    {"trait_type": "Type", "value": "Fire"},
+    {"trait_type": "Price", "value": "0.1 MON"}
+  ]
+}
